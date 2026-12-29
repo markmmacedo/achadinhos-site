@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Entre no grupo · Achadinhos no Queima</title>
+<meta name="description" content="Achadinhos de casa, cozinha, beleza e moda todo dia no WhatsApp, de graça.">
+<meta property="og:title" content="Entre no grupo de achadinhos da Adê 🔥">
+<meta property="og:description" content="Achadinhos de casa, cozinha, beleza e moda todo dia no WhatsApp, de graça.">
+<meta property="og:image" content="https://achadinhosnoqueima.com.br/ade.jpg">
+<meta property="og:url" content="https://achadinhosnoqueima.com.br/grupo">
+<meta name="theme-color" content="#0f1b33">
+<link rel="icon" href="ade-320.jpg">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-items: center; background: radial-gradient(ellipse 80% 40% at 50% 0%, rgba(255,122,26,.22), transparent 70%), linear-gradient(180deg, #16264a, #0f1b33); color: #f6f1ea; font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; text-align: center; }
+  main { width: 100%; max-width: 440px; padding: 24px 20px; }
+  img { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 3px #ff7a1a, 0 0 36px rgba(255,122,26,.55); }
+  h1 { font-size: 1.6rem; line-height: 1.2; margin: 18px 0 8px; text-wrap: balance; }
+  p { margin: 0 auto; max-width: 34ch; color: #b9c2d6; }
+  .btn { display: block; margin: 24px 0 12px; padding: 19px 18px; border-radius: 16px; background: #25d366; color: #06321a; font-weight: 700; font-size: 1.15rem; text-decoration: none; }
+  .btn:focus-visible { outline: 3px solid #ffb347; outline-offset: 3px; }
+  .dica { font-size: .92rem; }
+  footer { margin-top: 28px; font-size: .78rem; color: #b9c2d6; }
+  footer a { color: #ffb347; }
+</style>
+</head>
+<body>
+<main>
+  <img src="ade-320.jpg" width="112" height="112" alt="Adê, do Achadinhos no Queima">
+  <h1>Achadinhos todo dia no seu WhatsApp 🔥</h1>
+  <p>Casa, cozinha, beleza e moda. É de graça e você sai quando quiser.</p>
+  <!-- ÚNICO lugar para trocar quando abrir um grupo novo. -->
+  <a class="btn" id="entrar" href="https://chat.whatsapp.com/CBDda2gvzBe7aOjYGu5xhD">Entrar no grupo</a>
+  <p class="dica">O WhatsApp vai abrir. É só confirmar a entrada por lá.</p>
+  <footer>Alguns links do grupo são de afiliado: posso receber comissão, sem custo extra para você.<br><a href="privacidade.html">Política de Privacidade</a></footer>
+</main>
+<script>
+  // Código da conta no GoatCounter (sem cookies). Vazio = não conta nada.
+  var CONTADOR = '';
+  // De onde a pessoa veio: /grupo?de=threads. Fora da lista vira "outros".
+  var de = new URLSearchParams(location.search).get('de') || 'direto';
+  if (['direto', 'threads', 'instagram', 'site', 'pinterest', 'amiga'].indexOf(de) < 0) de = 'outros';
+  if (CONTADOR) {
+    window.goatcounter = { path: '/grupo/' + de, title: 'Página do grupo (' + de + ')' };
+    var b = document.getElementById('entrar');
+    b.setAttribute('data-goatcounter-click', 'entrar-no-grupo-' + de);
+    b.setAttribute('data-goatcounter-title', 'Clique em Entrar no grupo (' + de + ')');
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://gc.zgo.at/count.js';
+    s.setAttribute('data-goatcounter', 'https://' + CONTADOR + '.goatcounter.com/count');
+    document.body.appendChild(s);
+  }
+</script>
+</body>
+</html>
