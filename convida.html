@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Convida uma amiga · Achadinhos no Queima</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 30%, #24407c, #0f1b33 70%); color: #fff; font-family: system-ui, sans-serif; text-align: center; }
+  main { padding: 24px; max-width: 420px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; }
+  p { opacity: .85; line-height: 1.5; }
+  a { display: block; margin-top: 24px; padding: 18px; border-radius: 16px; background: #25d366; color: #06321a; font-weight: 700; font-size: 1.1rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Convida uma amiga 🧡</h1>
+  <p>Toca no botão, escolhe pra quem mandar e envia. A mensagem já vai pronta.</p>
+  <!-- Direto no api.whatsapp.com: o redirecionamento do wa.me estraga o emoji.
+       O texto da mensagem está no link. Se o convite do grupo mudar, trocar aqui também. -->
+  <a id="ir" href="https://api.whatsapp.com/send?text=Oi!%20T%C3%B4%20num%20grupo%20de%20achadinhos%20de%20casa%2C%20cozinha%2C%20beleza%20e%20moda%20no%20WhatsApp%20e%20lembrei%20de%20voc%C3%AA%20%F0%9F%A7%A1%20%C3%89%20de%20gra%C3%A7a%2C%20entra%20aqui%3A%20https%3A%2F%2Fchat.whatsapp.com%2FCBDda2gvzBe7aOjYGu5xhD">Escolher no WhatsApp</a>
+</main>
+<script>location.href = document.getElementById('ir').href;</script>
+</body>
+</html>
